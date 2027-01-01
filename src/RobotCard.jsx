@@ -14,8 +14,8 @@ const RobotCard = () => {
   return(
     <div className='cards'>
       {data.map(user => (
-        <div className="card-container"> 
-          <div><img src = {`https://robohash.org/${user.username}`} alt = '' /></div>
+        <div className="card-container" key={user.id}>
+          <div><img src = {`https://robohash.org/${user.username}`} alt = {`${user.username} avatar`} /></div>
           <div className="username">{'Name:'} {user.username}</div>
           <div className="username">{'Phone:'} {user.phone}</div>
           <div className="username">{'Company: '}{user.company.name}</div>
