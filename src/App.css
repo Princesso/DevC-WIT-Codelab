@@ -40,3 +40,9 @@ img {
     transform: rotate(360deg);
   }
 }
+
+.status {
+  color: white;
+  margin: 0;
+  padding: 2rem 1rem;
+}
