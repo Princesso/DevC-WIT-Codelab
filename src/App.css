@@ -1,6 +1,7 @@
 .App {
   text-align: center;
-  width: 100vw;
+  width: 100%;
+  min-height: 100vh;
   background: black;
 }
 
@@ -38,4 +39,10 @@ img {
   to {
     transform: rotate(360deg);
   }
+}
+
+.status {
+  color: white;
+  margin: 0;
+  padding: 2rem 1rem;
 }
